@@ -1,0 +1,97 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>РИТМ · CRM</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5f6;color:#192122;font:14px Arial,sans-serif;--rose:#e8b3c2;--ink:#241f22;--muted:#627071;--line:#e4e9e9}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,3vw,40px);letter-spacing:-1.6px}h2{font-size:20px;letter-spacing:-.5px}p,small{color:var(--muted);line-height:1.55}small{font-size:12px;display:block}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit;border:1px solid #dce1e2;background:white;color:inherit;padding:12px 15px;border-radius:10px;min-width:0}button{cursor:pointer;font-weight:600;white-space:nowrap;transition:.15s}button:hover,tr:hover td{background:#faedf1;color:#152111}button:disabled{opacity:.42;cursor:default}input:focus,textarea:focus,select:focus{outline:2px solid #b0667d}button.primary{background:var(--rose);border-color:transparent;color:#281b21}button.primary:hover{background:#dca0b2}.dark{background:var(--ink);color:white}.flex,header,nav,.tools,.pager,.title,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread,header,.title,.pager{justify-content:space-between}
+header{background:var(--ink);color:white;padding:18px 5%;gap:20px}.logo{font-size:27px;letter-spacing:-1.5px;font-weight:800;display:flex;align-items:center;gap:11px}.logo span{font:12px Arial;letter-spacing:1px;color:var(--rose);border:1px solid #7f616b;padding:4px 6px;border-radius:6px}nav button,header button{background:transparent;color:#bcc6c6;border:none}nav button.active{background:#45363d;color:var(--rose)}header small{color:#c1cecb}main{width:min(90%,1350px);margin:38px auto 70px}.title{margin-bottom:26px}.title p{margin-top:7px}.panel,.metric,dialog{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 3px 8px #13221a04}.panel{overflow:hidden}.pad{padding:25px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}.metric{padding:22px;position:relative;overflow:hidden}.metric strong{display:block;font-size:clamp(23px,2.4vw,36px);letter-spacing:-1px;margin:14px 0 2px}.metric:first-child{background:var(--ink);color:white}.metric:first-child small{color:#c4cecc}.metric:first-child:after{content:"";position:absolute;right:20px;top:24px;width:10px;height:10px;border-radius:50%;background:var(--rose)}.tools,.pager{padding:18px 22px}.tools input{flex:1;min-width:180px}.pager{border-top:1px solid var(--line)}.pager button{padding:9px 13px}.pager .active{background:var(--ink);color:white}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:16px 21px;border-top:1px solid var(--line)}th{background:#f8f9fa;font-size:12px;color:var(--muted);font-weight:500}td b{display:block;margin-bottom:4px}td:last-child{text-align:right}td button{font-weight:500;padding:8px 11px;font-size:13px}.chip{padding:6px 10px;border-radius:20px;font-size:12px;white-space:nowrap;font-weight:600}.s0{color:#315caf;background:#e8efff}.s1{background:#fff1d7;color:#945c10}.s2{background:#e2f7ce;color:#356813}.s3{background:#f8e8ea;color:#9e3f4c}
+dialog{width:min(470px,94%);padding:26px;max-height:94dvh;color:inherit}dialog::backdrop{background:#0b14167d}label{display:block;font-weight:600;font-size:13px;margin:16px 0}label input,label select,textarea{display:block;width:100%;margin-top:7px;font:16px Arial;resize:vertical}.danger,.error{color:#ad303b}.error{margin:12px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two label{margin:0}.plot{display:grid;grid-template-columns:2fr 1fr;gap:18px}.chart{display:flex;align-items:flex-end;gap:3%;height:265px;margin:25px 0 12px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(0deg,#edf0f0 0 1px,transparent 1px 55px)}.bar{flex:1;text-align:center;font-size:12px}.bar i{display:block;background:#45383e;border-radius:7px 7px 0 0;margin-top:8px}.bar:last-child i{background:var(--rose)}.months{display:flex;justify-content:space-around;color:var(--muted)}.track{height:9px;background:#edf0f0;border-radius:10px;margin:9px 0 23px}.track div{background:#b56680;border-radius:10px;height:100%}.auth{max-width:440px;margin:9vh auto}.auth button{width:100%;margin-top:12px}.auth p{margin:12px 0 23px}.auth h1{font-size:31px}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;border-radius:12px;padding:15px 20px;z-index:5}#toast:empty{display:none}.check{margin:0;display:flex;align-items:center;gap:8px;font-weight:500}.check input{width:17px;margin:0;height:17px;accent-color:#944862}.empty{text-align:center;padding:46px}.mobile{display:none}
+@media(max-width:980px){header{gap:10px}nav{order:3;width:100%;gap:4px}nav button{padding:11px}.plot{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr;gap:10px}td,th{padding:13px 10px}}
+@media(max-width:760px){.logo{font-size:22px}.logo span{font-size:10px}header{padding:15px 4%}header button{padding:7px}header .flex{gap:5px;font-size:12px}main{width:92%;margin-top:24px}.metric,.pad,.tools,.pager{padding:16px}.metric:first-child:after{display:none}.tools input{flex-basis:100%}.tools select{flex:1;padding:11px 6px}.mobile{display:block}thead{display:none}tbody,table{display:block}tr{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;border-top:1px solid var(--line);padding:16px}td{padding:0;border:0}td:nth-child(even){text-align:right}td:nth-child(3){grid-area:1/2}td:nth-child(2){text-align:left}td:nth-child(4){grid-area:2/2}td:last-child{grid-area:3/2}td:first-child{overflow-wrap:anywhere}.bar{font-size:10px}.chart{gap:1%}.title{margin-bottom:16px}.metric strong{font-size:22px}.pager .flex{gap:5px}.pager button{padding:8px 10px}.two{grid-template-columns:1fr}nav button{padding:10px 8px}.auth{margin:5vh auto}.plot .pad{padding:14px}.title .primary{padding:12px}.tools input{font-size:16px}}
+</style>
+<header><a href="../" class="logo">РИТМ. <span>CRM</span></a><nav id="nav"></nav><div id="account"><a href="../">На сайт ↗</a></div></header>
+<main id="root">Загрузка…</main><dialog id="modal"></dialog><div role="status" id="toast"></div>
+<script src="../assets/logic.js"></script><script src="../assets/demo.js"></script><script>
+const $=id=>document.getElementById(id),root=$('root'),modal=$('modal'),states=['Новая','В работе','Продажа','Отказ'],sports=['Силовая','Бокс','Растяжка']
+let me,rows=[],staff=[],page=1,view=0,query='',status='',sport='',source='',timer,month=0,demo=localStorage.getItem('demo')!=='off'
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const money=x=>x.toLocaleString('ru-RU')+' ₽', date=(t,time=false)=>new Date(t).toLocaleString('ru-RU',{timeZone:'Europe/Moscow',day:'numeric',month:'short',...(time?{hour:'2-digit',minute:'2-digit'}:{year:'numeric'})})
+const opts=(arr,v)=>arr.map(a=>'<option '+(a===v?'selected':'')+'>'+esc(a)+'</option>').join('')
+function notify(s){clearTimeout(timer);$('toast').textContent=s;timer=setTimeout(()=>$('toast').textContent='',3500)}
+async function api(url,body){
+ const res=await portfolioRequest(url,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{})
+ const data=await res.json().catch(()=>({error:'Сервис временно недоступен'}))
+ if(res.status===401&&me)location.reload()
+ if(!res.ok||data.error)throw Error(data.error||'Ошибка сервера')
+ return data
+}
+async function init(){
+ try{const state=await api('me');me=state.me;if(!me)return auth(state.first,state.first)
+ $('account').innerHTML='<div class="flex"><div>'+esc(me.login)+'<small>'+role(me)+'</small></div><button onclick="logout()">Выйти</button></div>'
+ await refresh()}catch(e){root.textContent=e.message}
+}
+function role(u){return u.role==='admin'?'Администратор':'Менеджер'}
+function auth(reg,first){
+ root.innerHTML=`<form class="panel pad auth" id="auth"><h1>${reg?'Регистрация':'Вход в CRM'}</h1><p>${first?'Первый аккаунт станет администратором клуба. Используйте отдельный пароль для демо.':reg?'Новый сотрудник получит роль менеджера. Используйте отдельный пароль для демо.':'Портфолио-демо. Войдите как demo или manager с паролем RitmDemo2026. Здесь вымышленные заявки. Изменения хранятся в этом браузере.'}</p><label>Логин<input required name="login" minlength="3" maxlength="30" autocomplete="username" placeholder="Например, marina"></label><label>Пароль<input required name="password" type="password" minlength="8" maxlength="100" placeholder="От 8 символов" autocomplete="${reg?'new-password':'current-password'}"></label><div class="error" role="alert"></div><button class="primary">${reg?'Создать аккаунт':'Войти'} ↗</button></form>`
+ $('auth').onsubmit=async e=>{e.preventDefault();const f=e.target;f.querySelector('button').disabled=true;try{await api(reg?'register':'login',Object.fromEntries(new FormData(f)));await init()}catch(err){f.querySelector('.error').textContent=err.message;f.querySelector('button').disabled=false}}
+}
+async function logout(){try{await api('logout',{});location.reload()}catch(e){notify(e.message)}}
+async function refresh(){const r=await api('list');rows=r.rows;staff=r.staff;render(view)}
+function render(n){
+ view=n;const tabs=['Заявки','Аналитика',...(me.role==='admin'?['Команда']:[])]
+ $('nav').innerHTML=tabs.map((x,i)=>`<button class="${i===n?'active':''}" onclick="render(${i})">${x}</button>`).join('')
+ const toggle=`<label class="check"><input type="checkbox" ${demo?'checked':''} onchange="demo=this.checked;localStorage.setItem('demo',demo?'on':'off');page=1;render(view)">Демо-данные</label>`
+ root.innerHTML=`<div class="title"><div><h1>${tabs[n]}</h1><p>${['Записи с сайта и обращения в клуб','Продажи и закрытые заявки по московскому времени','Доступ сотрудников к CRM'][n]}</p></div><div class="flex">${n===2?'':toggle+'<button onclick="refresh().catch(e=>notify(e.message))" aria-label="Обновить" title="Обновить">↻</button>'}${n===0?'<button class="primary" onclick="edit()">＋ Новая заявка</button>':''}</div></div><div id="content"></div>`
+ if(n===0)leads();else if(n===1)analytics();else $('content').innerHTML='<div class="panel pad"><p>Администратор может удалять заявки и видеть команду. Менеджер может просматривать, создавать и редактировать заявки.</p>'+staff.map(u=>'<div class="pager"><b>'+esc(u.login)+'</b><span>'+role(u)+'</span></div>').join('')+'</div>'
+}
+const visible=()=>rows.filter(r=>demo||r.source!=='Демо')
+const metrics=items=>'<div class="metrics">'+items.map(([a,b,c])=>'<div class="metric">'+a+'<strong>'+b+'</strong><small>'+c+'</small></div>').join('')+'</div>'
+function leads(){
+ const a=visible(),cnt=i=>a.filter(r=>r.status===states[i]).length
+ $('content').innerHTML=metrics([['Все заявки',a.length,'За всё время'],['Новые',cnt(0),'Ждут ответа'],['В работе',cnt(1),'Ведём диалог'],['Продажи',cnt(2),'Успешно закрыты']])+`
+ <div class="panel"><div class="tools"><input type="search" aria-label="Поиск" placeholder="Имя, номер или заметка" value="${esc(query)}" oninput="query=this.value;page=1;table()">
+ ${[['Статусы',states,status,'statusFilter'],['Направления',sports,sport,'sportFilter'],['Источники',['CRM','Сайт',...(demo?['Демо']:[])],source,'sourceFilter']].map(([label,arr,val,id])=>`<select id="${id}" aria-label="${label}" onchange="filterRows()"><option value="">${label}</option>${opts(arr,val)}</select>`).join('')}<button onclick="reset()">Сбросить</button></div><div id="table"></div></div>`
+ if(!demo&&source==='Демо')source=''
+ table()
+}
+function reset(){query=status=sport=source='';page=1;leads()}
+function filterRows(){status=$('statusFilter').value;sport=$('sportFilter').value;source=$('sourceFilter').value;page=1;table()}
+function table(){
+ const a=visible().filter(r=>(!status||status===r.status)&&(!sport||sport===r.sport)&&(!source||source===r.source)&&[r.name,r.note,'#'+r.id].join(' ').toLowerCase().includes(query.trim().toLowerCase()))
+ const pages=Math.max(1,Math.ceil(a.length/8));page=Math.max(1,Math.min(pages,page))
+ $('table').innerHTML=a.length?`<table><thead><tr><th>Клиент</th><th>Тренировка</th><th>Статус</th><th>Сумма</th><th>Создана</th><th></th></tr></thead><tbody>${a.slice((page-1)*8,page*8).map(r=>`<tr><td><b>${esc(r.name)}</b><small>№ ${r.id} · ${r.source}</small></td><td>${r.sport}<small>${r.start?date(r.start,true):''}</small></td><td><span class="chip s${states.indexOf(r.status)}">${r.status}</span></td><td>${r.status==='Продажа'?money(r.amount):'—'}</td><td><small>${date(r.created)}</small></td><td><button onclick="edit(${r.id})">Открыть ↗</button></td></tr>`).join('')}</tbody></table>
+ <div class="pager"><small>${(page-1)*8+1}–${Math.min(a.length,page*8)} из ${a.length}</small><div class="flex"><button aria-label="Назад" ${page===1?'disabled':''} onclick="page--;table()">←</button>${Array.from({length:pages},(_,i)=>i+1).filter(i=>Math.abs(i-page)<2||i===1||i===pages).map(i=>`<button class="${i===page?'active':''}" onclick="page=${i};table()">${i}</button>`).join('')}<button aria-label="Далее" ${page===pages?'disabled':''} onclick="page++;table()">→</button></div></div>`:'<div class="empty">Заявок не найдено</div>'
+}
+function edit(id=0){
+ const r=rows.find(x=>x.id===id)||{name:'',sport:sports[0],status:states[0],amount:0,note:''}
+ modal.innerHTML=`<form id="editor"><div class="flex spread"><h2>${id?'Заявка № '+id:'Новая заявка'}</h2><button type="button" aria-label="Закрыть" onclick="modal.close()">×</button></div>
+ <p>${r.start?date(r.start,true)+' МСК · ':''}${r.source||'CRM'}</p>
+ <label>Имя клиента<input id="person" required minlength="2" maxlength="60" value="${esc(r.name)}" placeholder="Имя и фамилия"></label>
+ <div class="two"><label>Направление<select id="activity">${opts(sports,r.sport)}</select></label><label>Статус<select id="stage" onchange="amountState()">${opts(states,r.status)}</select></label></div>
+ <label id="amountLabel">Сумма продажи, ₽<input id="amount" type="number" step="1" min="0" max="10000000" required value="${r.amount}"></label>
+ <label>Заметка<textarea id="note" rows="3" maxlength="500" placeholder="Что обсудили с клиентом?">${esc(r.note)}</textarea></label>
+ <div class="error" id="err" role="alert"></div><div class="flex spread"><button class="primary" id="save">Сохранить</button>${id&&me.role==='admin'?'<button type="button" class="danger" id="del">Удалить</button>':''}</div></form>`
+ amountState();modal.showModal()
+ async function submit(action,data){
+ $('save').disabled=true
+ try{await api(action,data);modal.close();if(!id){page=1;status=source=sport=query=''}await refresh();notify(action==='delete'?'Заявка удалена':'Сохранено')}
+ catch(e){if(modal.open)$('err').textContent=e.message;else notify(e.message)}finally{$('save').disabled=false}
+ }
+ $('editor').onsubmit=e=>{e.preventDefault();const name=$('person').value.trim()
+ if(name.length<2||!/^\p{L}+(?:[ ’'-]\p{L}+)*$/u.test(name))return $('err').textContent='Укажите имя буквами, без цифр и лишних пробелов.'
+ submit('save',{id,name,sport:$('activity').value,status:$('stage').value,note:$('note').value,amount:$('amount').disabled?0:Number($('amount').value)})}
+ if($('del'))$('del').onclick=()=>{if(confirm('Удалить заявку № '+id+' без возможности восстановления?'))submit('delete',{id})}
+}
+function amountState(){$('amountLabel').hidden=$('amount').disabled=$('stage').value!=='Продажа';$('amountLabel').style.display=$('amount').disabled?'none':'block'}
+function analytics(){
+ const now=new Date(Date.now()+10800000)
+ const start=i=>Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-i,1)-10800000
+ const label=(i,long)=>new Date(start(i)+10800000).toLocaleDateString('ru-RU',{timeZone:'UTC',month:long?'long':'short',...(long?{year:'numeric'}:{})})
+ const a=visible(),closed=i=>a.filter(r=>r.closed>=start(i)&&r.closed<start(i-1)),total=arr=>arr.reduce((s,r)=>s+r.amount,0)
+ const c=closed(month),won=c.filter(r=>r.status==='Продажа'),rev=total(c),series=Array.from({length:6},(_,i)=>total(closed(month+5-i))),max=Math.max(...series,1)
+ $('content').innerHTML=`<div class="flex" style="margin:0 0 18px"><select aria-label="Месяц" onchange="month=+this.value;analytics()">${Array.from({length:12},(_,i)=>'<option value="'+i+'" '+(month===i?'selected':'')+'>'+label(i,true)+'</option>').join('')}</select><small>Показатели за выбранный месяц</small></div>`+
+ metrics([['Выручка',money(rev),'По дате продажи'],['Закрыто',c.length,'Продажи и отказы'],['Продажи',won.length,'Отказов — '+(c.length-won.length)],['Средний чек',won.length?money(Math.round(rev/won.length)):'—','На одну продажу']])+
+ `<div class="plot"><div class="panel pad"><h2>Выручка по месяцам</h2><p>За полгода, ₽</p><div class="chart">${series.map((v,i)=>`<div class="bar" title="${label(month+5-i,true)} · ${money(v)}">${v.toLocaleString('ru-RU')}<i style="height:${210*v/max}px"></i></div>`).join('')}</div><div class="months">${series.map((_,i)=>'<span>'+label(month+5-i,false)+'</span>').join('')}</div></div>
+ <div class="panel pad"><h2>По направлениям</h2><p style="margin-bottom:34px">Выручка за месяц</p>${sports.map(s=>{const v=total(won.filter(r=>r.sport===s));return `<div class="flex spread"><span>${s}</span><b>${money(v)}</b></div><div class="track"><div style="width:${100*v/(rev||1)}%"></div></div>`}).join('')}</div></div><p style="margin-top:16px">${demo?'Включены примеры с пометкой «Демо».':'Без демонстрационных данных.'} Учитывается текущий статус каждой заявки.</p>`
+}
+init()
+</script></html>
